@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KSport - Cửa hàng thể thao</title>
+
+    <!-- Kết nối Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Kết nối Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- CSS tùy chỉnh giao diện -->
+    <style>
+        body {
+            background-color: #0d0d12;
+            color: #f8f9fa;
+        }
+
+        .navbar {
+            background-color: #212529;
+        }
+
+        .section-title {
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background-color: #191923;
+            color: #f8f9fa;
+            border: 1px solid #343a40;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #198754;
+        }
+
+        .product-img {
+            height: 280px;
+            object-fit: contain;
+            background-color: #ffffff;
+        }
+
+        .category-icon {
+            font-size: 40px;
+            color: #20c997;
+        }
+
+        .benefit-icon {
+            font-size: 35px;
+            color: #20c997;
+        }
+
+        .footer {
+            background-color: #191923;
+            border-top: 1px solid #343a40;
+        }
+
+        .footer a {
+            color: #adb5bd;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: #20c997;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+
+        <div class="container">
+
+            <!-- Tên cửa hàng -->
+            <a class="navbar-brand fw-bold text-success" href="#">
+                <i class="bi bi-lightning-charge-fill"></i>
+                KSport
+            </a>
+
+            <!-- Nút hiện menu khi màn hình nhỏ -->
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- Nội dung Navbar -->
+            <div class="collapse navbar-collapse" id="menu">
+
+                <!-- Các mục bên trái -->
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">
+                            Trang chủ <i class="bi bi-house-door-fill"></i>
+                        </a>
+                    </li>
+
+                    <!-- Danh mục dạng xổ xuống -->
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle" href="#"
+                           role="button" data-bs-toggle="dropdown">
+
+                            Danh mục <i class="bi bi-list"></i>
+
+                        </a>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a class="dropdown-item" href="#danhmuc">
+                                    Quần áo thể thao
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#danhmuc">
+                                    Giày thể thao
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#danhmuc">
+                                    Dụng cụ thể thao
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item" href="#danhmuc">
+                                    Phụ kiện
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gioithieu">
+                            Giới thiệu <i class="bi bi-info-circle"></i>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#footer">
+                            Liên hệ <i class="bi bi-telephone-fill"></i>
+                        </a>
+                    </li>
+
+                </ul>
+
+                <!-- Ô tìm kiếm -->
+                <form class="d-flex me-lg-3 mb-2 mb-lg-0" role="search">
+
+                    <input class="form-control me-2"
+                           type="search"
+                           placeholder="Tìm kiếm sản phẩm"
+                           aria-label="Tìm kiếm sản phẩm">
+
+                    <button class="btn btn-outline-success" type="submit">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                </form>
+
+                <!-- Giỏ hàng và tài khoản -->
+                <div class="d-flex gap-2 flex-wrap">
+
+                    <a class="btn btn-outline-light" href="#">
+                        Giỏ hàng <i class="bi bi-cart4"></i>
+                    </a>
+
+                    <a class="btn btn-outline-success" href="#">
+                        Đăng nhập
+                    </a>
+
+                    <a class="btn btn-success" href="#">
+                        Đăng ký
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= BANNER ================= -->
+    <section class="container-fluid p-0">
+
+        <img src="../public/images/banner-ksport.png"
+             class="img-fluid w-100"
+             alt="KSport - Thoải mái vận động, sẵn sàng bứt phá">
+
+    </section>
+
+
+    <!-- ================= GIỚI THIỆU ================= -->
+    <section class="container my-5 text-center" id="gioithieu">
+
+        <h2 class="section-title">
+            Chào mừng đến với <span class="text-success">KSport</span>
+        </h2>
+
+        <p class="text-secondary">
+            KSport chuyên cung cấp quần áo, giày dép và dụng cụ thể thao
+            chất lượng, giúp bạn tự tin vận động và theo đuổi đam mê thể thao.
+        </p>
+
+    </section>
+
+
+    <!-- ================= DANH MỤC SẢN PHẨM ================= -->
+    <section class="container my-5" id="danhmuc">
+
+        <h2 class="text-center section-title">
+            Danh mục <span class="text-success">sản phẩm</span>
+        </h2>
+
+        <div class="row">
+
+            <!-- Danh mục 1 -->
+            <div class="col-12 col-sm-6 col-lg-3 mb-4">
+
+                <div class="card h-100 text-center">
+
+                    <div class="card-body">
+
+                        <i class="bi bi-person-standing category-icon"></i>
+
+                        <h5 class="card-title fw-bold mt-3">
+                            Quần áo thể thao
+                        </h5>
+
+                        <p class="text-secondary">
+                            Trang phục thoải mái, phù hợp cho các hoạt động thể thao.
+                        </p>
+
+                        <a href="#sanpham" class="btn btn-outline-success w-100">
+                            Xem danh mục
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Danh mục 2 -->
+            <div class="col-12 col-sm-6 col-lg-3 mb-4">
+
+                <div class="card h-100 text-center">
+
+                    <div class="card-body">
+
+                        <i class="bi bi-basket category-icon"></i>
+
+                        <h5 class="card-title fw-bold mt-3">
+                            Giày thể thao
+                        </h5>
+
+                        <p class="text-secondary">
+                            Những mẫu giày dành cho tập luyện và vận động.
+                        </p>
+
+                        <a href="#sanpham" class="btn btn-outline-success w-100">
+                            Xem danh mục
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Danh mục 3 -->
+            <div class="col-12 col-sm-6 col-lg-3 mb-4">
+
+                <div class="card h-100 text-center">
+
+                    <div class="card-body">
+
+                        <i class="bi bi-dribbble category-icon"></i>
+
+                        <h5 class="card-title fw-bold mt-3">
+                            Dụng cụ thể thao
+                        </h5>
+
+                        <p class="text-secondary">
+                            Dụng cụ hỗ trợ tập luyện và chơi thể thao.
+                        </p>
+
+                        <a href="#sanpham" class="btn btn-outline-success w-100">
+                            Xem danh mục
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Danh mục 4 -->
+            <div class="col-12 col-sm-6 col-lg-3 mb-4">
+
+                <div class="card h-100 text-center">
+
+                    <div class="card-body">
+
+                        <i class="bi bi-backpack category-icon"></i>
+
+                        <h5 class="card-title fw-bold mt-3">
+                            Phụ kiện
+                        </h5>
+
+                        <p class="text-secondary">
+                            Các phụ kiện tiện ích đồng hành cùng bạn khi vận động.
+                        </p>
+
+                        <a href="#sanpham" class="btn btn-outline-success w-100">
+                            Xem danh mục
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= SẢN PHẨM NỔI BẬT ================= -->
+    <section class="container my-5" id="sanpham">
+
+        <h2 class="text-center section-title">
+            Sản phẩm <span class="text-success">nổi bật</span>
+        </h2>
+
+        <div class="row">
+
+            <!-- Sản phẩm 1: Giày PEAK -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="../public/images/giay-peak-xanh-trang.jpg"
+                         class="card-img-top product-img"
+                         alt="Giày thể thao PEAK">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title fw-bold">
+                            Giày thể thao PEAK
+                        </h5>
+
+                        <p class="card-text text-success fw-bold">
+                            899.000đ
+                        </p>
+
+                        <a href="#" class="btn btn-outline-success">
+                            Xem chi tiết
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Sản phẩm 2: Bộ đồ đá banh -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="../public/images/bo-do-da-banh-den.jpg"
+                         class="card-img-top product-img"
+                         alt="Bộ đồ đá banh màu đen">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title fw-bold">
+                            Bộ đồ đá banh màu đen
+                        </h5>
+
+                        <p class="card-text text-success fw-bold">
+                            299.000đ
+                        </p>
+
+                        <a href="#" class="btn btn-outline-success">
+                            Xem chi tiết
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+             <!-- Sản phẩm 3: Giày xanh dương phối xanh lá -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="../public/images/giay-the-thao-xanh-duong-xanh-la.png"
+                         class="card-img-top product-img"
+                         alt="Giày thể thao xanh dương phối xanh lá">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title fw-bold">
+                            Giày thể thao xanh dương phối xanh lá
+                        </h5>
+
+                        <p class="card-text text-success fw-bold">
+                            799.000đ
+                        </p>
+
+                        <a href="#" class="btn btn-outline-success">
+                            Xem chi tiết
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Sản phẩm 4: Vớ thể thao -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="../public/images/vo-the-thao-nhieu-mau.jpg"
+                         class="card-img-top product-img"
+                         alt="Vớ thể thao nhiều màu">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title fw-bold">
+                            Vớ thể thao nhiều màu
+                        </h5>
+
+                        <p class="card-text text-success fw-bold">
+                            79.000đ
+                        </p>
+
+                        <a href="#" class="btn btn-outline-success">
+                            Xem chi tiết
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Sản phẩm 5: Bóng chuyền Mikasa -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="../public/images/bong-chuyen-mikasa-v200w.webp"
+                         class="card-img-top product-img"
+                         alt="Bóng chuyền Mikasa V200W">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title fw-bold">
+                            Bóng chuyền Mikasa V200W
+                        </h5>
+
+                        <p class="card-text text-success fw-bold">
+                            650.000đ
+                        </p>
+
+                        <a href="#" class="btn btn-outline-success">
+                            Xem chi tiết
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Sản phẩm 6: Vợt cầu lông -->
+            <div class="col-12 col-sm-6 col-lg-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img src="../public/images/vot-cau-long-flypower-black-pear.webp"
+                         class="card-img-top product-img"
+                         alt="Vợt cầu lông Flypower Black Pearl">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title fw-bold">
+                            Vợt cầu lông Flypower Black Pearl
+                        </h5>
+
+                        <p class="card-text text-success fw-bold">
+                            450.000đ
+                        </p>
+
+                        <a href="#" class="btn btn-outline-success">
+                            Xem chi tiết
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= VÌ SAO CHỌN KSPORT ================= -->
+    <section class="container my-5">
+
+        <h2 class="text-center section-title">
+            Vì sao chọn <span class="text-success">KSport?</span>
+        </h2>
+
+        <div class="row">
+
+            <!-- Ưu điểm 1 -->
+            <div class="col-12 col-md-4 mb-4">
+
+                <div class="card h-100 text-center">
+
+                    <div class="card-body">
+
+                        <i class="bi bi-patch-check-fill benefit-icon"></i>
+
+                        <h5 class="fw-bold mt-3">
+                            Chất lượng đảm bảo
+                        </h5>
+
+                        <p class="text-secondary">
+                            Sản phẩm đáp ứng nhu cầu tập luyện và vận động thể thao.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Ưu điểm 2 -->
+            <div class="col-12 col-md-4 mb-4">
+
+                <div class="card h-100 text-center">
+
+                    <div class="card-body">
+
+                        <i class="bi bi-grid-fill benefit-icon"></i>
+
+                        <h5 class="fw-bold mt-3">
+                            Đa dạng sản phẩm
+                        </h5>
+
+                        <p class="text-secondary">
+                            Nhiều lựa chọn về quần áo, giày dép và dụng cụ thể thao.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Ưu điểm 3 -->
+            <div class="col-12 col-md-4 mb-4">
+
+                <div class="card h-100 text-center">
+
+                    <div class="card-body">
+
+                        <i class="bi bi-headset benefit-icon"></i>
+
+                        <h5 class="fw-bold mt-3">
+                            Hỗ trợ khách hàng
+                        </h5>
+
+                        <p class="text-secondary">
+                            Hỗ trợ khách hàng trong quá trình lựa chọn sản phẩm.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer mt-5 pt-5 pb-3" id="footer">
+
+        <div class="container">
+
+            <div class="row">
+
+                <!-- Thông tin cửa hàng -->
+                <div class="col-12 col-md-4 mb-4">
+
+                    <h5 class="fw-bold text-success">
+                        <i class="bi bi-lightning-charge-fill"></i>
+                        KSport
+                    </h5>
+
+                    <p class="text-secondary">
+                        KSport - Đồng hành cùng bạn trên hành trình vận động
+                        và chinh phục những thử thách mới.
+                    </p>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-geo-alt-fill text-success"></i>
+                        Cần Thơ, Việt Nam
+                    </p>
+
+                </div>
+
+
+                <!-- Liên kết nhanh -->
+                <div class="col-12 col-md-4 mb-4">
+
+                    <h5 class="fw-bold mb-3">
+                        Liên kết nhanh
+                    </h5>
+
+                    <ul class="list-unstyled">
+
+                        <li class="mb-2">
+                            <a href="#">
+                                <i class="bi bi-chevron-right"></i>
+                                Trang chủ
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#danhmuc">
+                                <i class="bi bi-chevron-right"></i>
+                                Danh mục sản phẩm
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#sanpham">
+                                <i class="bi bi-chevron-right"></i>
+                                Sản phẩm nổi bật
+                            </a>
+                        </li>
+
+                        <li class="mb-2">
+                            <a href="#gioithieu">
+                                <i class="bi bi-chevron-right"></i>
+                                Giới thiệu
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+                <!-- Thông tin liên hệ -->
+                <div class="col-12 col-md-4 mb-4">
+
+                    <h5 class="fw-bold mb-3">
+                        Thông tin liên hệ
+                    </h5>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-telephone-fill text-success"></i>
+                        Hotline: 0123 456 789
+                    </p>
+
+                    <p class="text-secondary">
+                        <i class="bi bi-envelope-fill text-success"></i>
+                        Email: ksport@gmail.com
+                    </p>
+
+                    <h6 class="fw-bold">
+                        Theo dõi chúng tôi
+                    </h6>
+
+                    <div class="d-flex gap-3">
+
+                        <a href="#" class="btn btn-outline-success">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="#" class="btn btn-outline-success">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <a href="#" class="btn btn-outline-success">
+                            <i class="bi bi-tiktok"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Bản quyền -->
+            <hr class="border-secondary">
+
+            <div class="text-center text-secondary">
+
+                <p class="mb-1">
+                    © 2026 KSport. All rights reserved.
+                </p>
+
+                <p class="mb-0">
+                    Thoải mái vận động, sẵn sàng bứt phá.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Kết nối Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
