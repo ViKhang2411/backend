@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KSport - Chi tiết sản phẩm</title>
+  <link rel="stylesheet" href="css/chitiet.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="topbar">
+    <div class="logo">K<span>Sport</span></div>
+    <div class="search">
+      <input type="text" placeholder="Tìm kiếm sản phẩm thể thao...">
+      <button>⌕</button>
+    </div>
+    <div class="header-links">
+      <a href="#">♡ Yêu thích</a>
+      <a href="#">♙ Tài khoản</a>
+      <a href="#" class="cart">🛒 <b>Giỏ hàng</b><em id="cartCount">0</em></a>
+    </div>
+  </div>
+  <nav>
+    <a href="#">Trang chủ</a>
+    <a href="#">Sản phẩm</a>
+    <a href="#">Dụng cụ thể thao</a>
+    <a href="#">Trang phục</a>
+    <a href="#">Phụ kiện</a>
+    <a href="#">Khuyến mãi</a>
+  </nav>
+</header>
+
+<main class="container">
+  <div class="breadcrumb">
+    <a href="#">Trang chủ</a><span>›</span><a href="#">Sản phẩm</a><span>›</span>
+    <span data-field="loaiDungCu">...</span>
+  </div>
+
+  <p id="errorBox" style="display:none;padding:24px;color:#b91c1c;font-weight:600"></p>
+
+  <section class="product-card" id="productCard">
+    <div class="gallery">
+      <div class="main-image">
+        <div class="sport-icon">⚽</div>
+        <div class="image-label">ẢNH SẢN PHẨM</div>
+      </div>
+      <div class="thumbs">
+        <button class="thumb active">⚽</button>
+        <button class="thumb">🏟️</button>
+        <button class="thumb">🎯</button>
+      </div>
+    </div>
+
+    <div class="info">
+      <div class="brand" data-field="thuongHieu">...</div>
+      <h1 data-field="tenSP">Đang tải...</h1>
+
+      <div class="price-box">
+        <div class="price" data-field="giaBan">...</div>
+      </div>
+
+      <div class="shipping">
+        <span>🚚</span>
+        <div><b>Miễn phí vận chuyển</b><small>Cho đơn hàng từ 500.000 ₫</small></div>
+      </div>
+
+      <div class="specs">
+        <div><label>Mã sản phẩm</label><strong data-field="maSP">-</strong></div>
+        <div><label>Thương hiệu</label><strong data-field="thuongHieu">-</strong></div>
+        <div><label>Loại dụng cụ</label><strong data-field="loaiDungCu">-</strong></div>
+        <div><label>Kích thước</label><strong data-field="kichThuoc">-</strong></div>
+        <div><label>Màu sắc</label><strong data-field="mauSac">-</strong></div>
+      </div>
+
+      <div class="stock"><span></span> <b id="stockText">Đang kiểm tra</b> <small id="stockCount"></small></div>
+
+      <div class="quantity">
+        <label>Số lượng</label>
+        <div class="stepper">
+          <button id="minus">−</button>
+          <input id="qty" value="1" readonly>
+          <button id="plus">+</button>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn add" id="addCart">🛒 Thêm vào giỏ hàng</button>
+        <button class="btn buy">Mua ngay</button>
+      </div>
+
+      <div class="benefits">
+        <div>✓ <span><b>Hàng chính hãng</b><small>Cam kết sản phẩm chất lượng</small></span></div>
+        <div>↻ <span><b>Đổi trả dễ dàng</b><small>Hỗ trợ đổi trả theo chính sách</small></span></div>
+        <div>🔒 <span><b>Thanh toán an toàn</b><small>Thông tin được bảo mật</small></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="below">
+    <div class="description">
+      <h2>Thông tin sản phẩm</h2>
+      <p>Sản phẩm thể thao được cung cấp bởi KSport. Các thông tin dưới đây tương ứng với dữ liệu sản phẩm trong hệ thống.</p>
+      <table>
+        <tr><td>Mã sản phẩm</td><td data-field="maSP">-</td></tr>
+        <tr><td>Tên sản phẩm</td><td data-field="tenSP">-</td></tr>
+        <tr><td>Thương hiệu</td><td data-field="thuongHieu">-</td></tr>
+        <tr><td>Loại dụng cụ</td><td data-field="loaiDungCu">-</td></tr>
+        <tr><td>Kích thước</td><td data-field="kichThuoc">-</td></tr>
+        <tr><td>Màu sắc</td><td data-field="mauSac">-</td></tr>
+        <tr><td>Giá bán</td><td data-field="giaBan">-</td></tr>
+        <tr><td>Số lượng tồn kho</td><td data-field="soLuongTonKho">-</td></tr>
+      </table>
+    </div>
+    <aside>
+      <h3>KSport</h3>
+      <p>Đồ thể thao cho mọi nhu cầu luyện tập và thi đấu.</p>
+      <div class="mini">🚚 Giao hàng toàn quốc</div>
+      <div class="mini">✓ Sản phẩm chất lượng</div>
+      <div class="mini">💬 Hỗ trợ khách hàng</div>
+    </aside>
+  </section>
+</main>
+
+<footer>
+  <div><b>KSport</b> — Cửa hàng bán đồ thể thao trực tuyến</div>
+  <div>© 2026 KSport. All rights reserved.</div>
+</footer>
+
+<div id="toast">Đã thêm sản phẩm vào giỏ hàng ✓</div>
+<script src="js/app.js"></script>
+</body>
+</html>
